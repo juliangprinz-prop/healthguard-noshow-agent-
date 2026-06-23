@@ -1,0 +1,56 @@
+{
+  "cat_cols": [
+    "gender",
+    "appointment_type",
+    "insurance_type"
+  ],
+  "num_cols": [
+    "age",
+    "distance_km",
+    "prev_noshow_count",
+    "lead_days",
+    "hour_of_day",
+    "day_of_week",
+    "sms_reminder_sent",
+    "weather_score",
+    "chronic_condition"
+  ],
+  "feature_cols": [
+    "gender",
+    "appointment_type",
+    "insurance_type",
+    "age",
+    "distance_km",
+    "prev_noshow_count",
+    "lead_days",
+    "hour_of_day",
+    "day_of_week",
+    "sms_reminder_sent",
+    "weather_score",
+    "chronic_condition"
+  ],
+  "metrics": {
+    "roc_auc": 0.6691,
+    "brier_score": 0.2207,
+    "avg_precision": 0.5577,
+    "accuracy": 0.658,
+    "precision_noshow": 0.6062,
+    "recall_noshow": 0.4381,
+    "f1_noshow": 0.5086,
+    "confusion_matrix": [
+      [
+        481,
+        115
+      ],
+      [
+        227,
+        177
+      ]
+    ],
+    "n_test": 1000,
+    "noshow_rate_test": 0.404,
+    "cv_auc_mean": 0.649,
+    "cv_auc_std": 0.0152
+  },
+  "threshold": 0.5
+}
